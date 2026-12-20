@@ -1,0 +1,40 @@
+[
+  {
+    "id": "term1-lsdl6-60m",
+    "title": "Đề ghép Lịch sử & Địa lí 6 chuẩn trường (60 phút · 28 câu · 10 điểm)",
+    "shortTitle": "Đề ghép Sử – Địa 60p",
+    "durationSeconds": 3600,
+    "totalScore": 10,
+    "isFullExam": true,
+    "sections": [
+      { "skill": "lichsu_mcq", "label": "Lịch sử · Trắc nghiệm 4 lựa chọn (3,0đ)", "count": 12 },
+      { "skill": "lichsu_tf", "label": "Lịch sử · Đúng/Sai 4 ý GDPT 2018 (2,0đ)", "count": 2 },
+      { "skill": "dialy_mcq", "label": "Địa lí · Trắc nghiệm 4 lựa chọn (3,0đ)", "count": 12 },
+      { "skill": "dialy_tf", "label": "Địa lí · Đúng/Sai 4 ý GDPT 2018 (2,0đ)", "count": 2 }
+    ]
+  },
+  {
+    "id": "mini-lichsu-30m",
+    "title": "Mini test riêng Phân môn Lịch sử 6 (30 phút · 14 câu · 5đ quy đổi 10)",
+    "shortTitle": "Mini test Lịch sử",
+    "durationSeconds": 1800,
+    "totalScore": 10,
+    "isFullExam": false,
+    "sections": [
+      { "skill": "lichsu_mcq", "label": "Lịch sử · Trắc nghiệm 4 lựa chọn", "count": 12 },
+      { "skill": "lichsu_tf", "label": "Lịch sử · Đúng/Sai 4 ý GDPT 2018", "count": 2 }
+    ]
+  },
+  {
+    "id": "mini-dialy-30m",
+    "title": "Mini test riêng Phân môn Địa lí 6 (30 phút · 14 câu · 5đ quy đổi 10)",
+    "shortTitle": "Mini test Địa lí",
+    "durationSeconds": 1800,
+    "totalScore": 10,
+    "isFullExam": false,
+    "sections": [
+      { "skill": "dialy_mcq", "label": "Địa lí · Trắc nghiệm 4 lựa chọn", "count": 12 },
+      { "skill": "dialy_tf", "label": "Địa lí · Đúng/Sai 4 ý GDPT 2018", "count": 2 }
+    ]
+  }
+]

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" role="img" aria-labelledby="title-plates desc-plates">
+  <title id="title-plates">Lược đồ sơ đồ hóa 7 địa mảng lớn của lớp vỏ Trái Đất</title>
+  <desc id="desc-plates">Sơ đồ trừu tượng 7 địa mảng lớn theo SGK Lịch sử và Địa lí 6 KNTT: Bắc Mỹ, Nam Mỹ, Âu - Á (có Việt Nam), Phi, Ấn Độ - Ô-xtrây-li-a, Thái Bình Dương, Nam Cực cùng hướng xô vào nhau và tách xa nhau.</desc>
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f6b6e"/>
+    </marker>
+  </defs>
+
+  <rect width="820" height="460" rx="14" fill="#eef6f7" stroke="#c8dcdf" stroke-width="2"/>
+  <text x="410" y="30" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="800" fill="#182230">LƯỢC ĐỒ SƠ ĐỒ HÓA 7 ĐỊA MẢNG LỚN CỦA LỚP VỎ TRÁI ĐẤT</text>
+  <text x="410" y="48" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#506070">(Minh họa kiến thức SGK Lịch sử &amp; Địa lí 6 · Kết nối tri thức với cuộc sống)</text>
+
+  <!-- 1. Mảng Thái Bình Dương (trái) -->
+  <rect x="26" y="76" width="136" height="248" rx="16" fill="#d9eef2" stroke="#0f6b6e" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="94" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#0a4f52">MẢNG</text>
+  <text x="94" y="202" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#0a4f52">THÁI BÌNH</text>
+  <text x="94" y="222" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#0a4f52">DƯƠNG</text>
+  <text x="94" y="246" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#4b6469">(phía tây)</text>
+
+  <!-- 2. Mảng Bắc Mỹ -->
+  <rect x="184" y="76" width="166" height="114" rx="16" fill="#fef3e2" stroke="#b45309" stroke-width="2"/>
+  <text x="267" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#8c3f05">MẢNG BẮC MỸ</text>
+  <text x="267" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b4b2a">Bắc bán cầu · Tây Đại Tây Dương</text>
+
+  <!-- 3. Mảng Nam Mỹ -->
+  <rect x="184" y="210" width="166" height="114" rx="16" fill="#fde8d2" stroke="#b45309" stroke-width="2"/>
+  <text x="267" y="264" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#8c3f05">MẢNG NAM MỸ</text>
+  <text x="267" y="284" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b4b2a">Tách xa Mảng Phi</text>
+
+  <!-- 4. Mảng Âu - Á -->
+  <rect x="396" y="76" width="286" height="114" rx="16" fill="#e6f5ee" stroke="#0f7652" stroke-width="2.5"/>
+  <text x="539" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#0a543a">MẢNG ÂU – Á</text>
+  <text x="539" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#2f5d4b">Tách xa Mảng Bắc Mỹ · Xô vào Mảng Ấn Độ – Ô-xtrây-li-a</text>
+  <rect x="538" y="150" width="128" height="26" rx="13" fill="#0f7652"/>
+  <text x="602" y="167" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#ffffff">★ Việt Nam thuộc mảng này</text>
+
+  <!-- 5. Mảng Phi -->
+  <rect x="396" y="210" width="132" height="114" rx="16" fill="#fff6db" stroke="#a16207" stroke-width="2"/>
+  <text x="462" y="262" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#7c4a03">MẢNG PHI</text>
+  <text x="462" y="282" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b5630">(Châu Phi)</text>
+
+  <!-- 6. Mảng Ấn Độ - Ô-xtrây-li-a -->
+  <rect x="546" y="210" width="136" height="114" rx="16" fill="#f3e8ff" stroke="#6d28d9" stroke-width="2"/>
+  <text x="614" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#5b21b6">MẢNG ẤN ĐỘ –</text>
+  <text x="614" y="274" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#5b21b6">Ô-XTRÂY-LI-A</text>
+  <text x="614" y="294" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#5e4b7a">Xô vào Mảng Âu – Á</text>
+
+  <!-- Mảng Thái Bình Dương (phải) -->
+  <rect x="702" y="76" width="94" height="248" rx="16" fill="#d9eef2" stroke="#0f6b6e" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="749" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0a4f52">MẢNG</text>
+  <text x="749" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0a4f52">THÁI BÌNH</text>
+  <text x="749" y="218" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0a4f52">DƯƠNG</text>
+  <text x="749" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#4b6469">(phía đông)</text>
+
+  <!-- 7. Mảng Nam Cực -->
+  <rect x="108" y="346" width="604" height="50" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="410" y="376" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#1e293b">MẢNG NAM CỰC (cùng một số địa mảng nhỏ xen giữa các mảng lớn)</text>
+
+  <!-- Diverging arrows (tách xa nhau): Bắc Mỹ <-> Âu-Á & Nam Mỹ <-> Phi -->
+  <line x1="373" y1="126" x2="352" y2="126" stroke="#0f6b6e" stroke-width="3" marker-end="url(#arrBlue)"/>
+  <line x1="373" y1="126" x2="394" y2="126" stroke="#0f6b6e" stroke-width="3" marker-end="url(#arrBlue)"/>
+  <text x="373" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="800" fill="#0f6b6e">Tách</text>
+
+  <line x1="373" y1="266" x2="352" y2="266" stroke="#0f6b6e" stroke-width="3" marker-end="url(#arrBlue)"/>
+  <line x1="373" y1="266" x2="394" y2="266" stroke="#0f6b6e" stroke-width="3" marker-end="url(#arrBlue)"/>
+  <text x="373" y="254" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="800" fill="#0f6b6e">Tách</text>
+
+  <!-- Converging arrows (xô vào nhau): TBD -> Bắc/Nam Mỹ, Ấn Độ-Úc -> Âu-Á, TBD -> Âu-Á -->
+  <line x1="158" y1="136" x2="176" y2="136" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <line x1="188" y1="136" x2="170" y2="136" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+
+  <line x1="158" y1="266" x2="176" y2="266" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <line x1="188" y1="266" x2="170" y2="266" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+
+  <line x1="614" y1="188" x2="614" y2="201" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <line x1="614" y1="214" x2="614" y2="201" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <text x="646" y="203" font-family="system-ui,sans-serif" font-size="10" font-weight="800" fill="#c0392b">Xô</text>
+
+  <line x1="678" y1="136" x2="694" y2="136" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <line x1="706" y1="136" x2="690" y2="136" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+
+  <!-- Legend -->
+  <rect x="26" y="408" width="768" height="38" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="48" y1="427" x2="72" y2="427" stroke="#0f6b6e" stroke-width="3" marker-end="url(#arrBlue)"/>
+  <line x1="48" y1="427" x2="28" y2="427" stroke="#0f6b6e" stroke-width="3"/>
+  <text x="84" y="431" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f6b6e">← → Hai mảng tách xa nhau</text>
+
+  <line x1="278" y1="427" x2="296" y2="427" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <line x1="316" y1="427" x2="298" y2="427" stroke="#c0392b" stroke-width="3" marker-end="url(#arrRed)"/>
+  <text x="328" y="431" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#c0392b">→ ← Hai mảng xô vào nhau (tạo dãy núi, vực sâu, động đất, núi lửa)</text>
+</svg>

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": "1.0.0",
+  "subjectId": "lsdl",
+  "grade": 6,
+  "term": 1,
+  "textbook": "KNTT",
+  "repoBasePath": "/ngocdiep-lichsu-dialy6/",
+  "storageKey": "chip_lsdl_g6_t1_v1",
+  "counts": {
+    "outlineBaselineQuestions": 36,
+    "mockQuestions": 168,
+    "supplementalQuestions": 16,
+    "pendingExcludedQuestions": 0,
+    "groups": 26,
+    "flashcards": 36,
+    "assets": 4
+  },
+  "files": {
+    "curriculum": "./data/curriculum.json",
+    "topics": "./data/topics.json",
+    "groups": "./data/groups.json",
+    "flashcards": "./data/flashcards.json",
+    "lessons": "./data/lessons.json",
+    "blueprints": "./data/blueprints.json",
+    "exams": "./data/exams.json",
+    "pending": "./data/questions/pending.json",
+    "questions": [
+      "./data/questions/outline.json",
+      "./data/questions/mock01.json",
+      "./data/questions/mock02.json",
+      "./data/questions/mock03.json",
+      "./data/questions/mock04.json",
+      "./data/questions/mock05.json",
+      "./data/questions/mock06.json",
+      "./data/questions/supplemental.json"
+    ]
+  },
+  "assets": [
+    {
+      "id": "fig-cac-dia-mang.svg",
+      "type": "image",
+      "path": "./assets/figures/fig-cac-dia-mang.svg",
+      "alt": "Lược đồ sơ đồ hóa 7 địa mảng lớn của lớp vỏ Trái Đất (SGK Lịch sử & Địa lí 6 KNTT)",
+      "origin": "kntt-schematic-svg",
+      "mime": "image/svg+xml",
+      "bytes": 8679,
+      "sha256": "0d617fd525ac8d83b40114718de9277af7019eb5c2c5af4e26f524a318371194"
+    },
+    {
+      "id": "fig-cau-tao-trai-dat.svg",
+      "type": "image",
+      "path": "./assets/figures/fig-cau-tao-trai-dat.svg",
+      "alt": "Mặt cắt 3 lớp cấu tạo bên trong của Trái Đất (Vỏ, Man-ti, Nhân)",
+      "origin": "kntt-schematic-svg",
+      "mime": "image/svg+xml",
+      "bytes": 3704,
+      "sha256": "906c4d6dc482e64318268b7bac70b6848d517f9caee8a5d7360dd3c13a4dad44"
+    },
+    {
+      "id": "fig-tu-quay-trai-dat.svg",
+      "type": "image",
+      "path": "./assets/figures/fig-tu-quay-trai-dat.svg",
+      "alt": "Chuyển động tự quay quanh trục từ Tây sang Đông và quy đổi múi giờ Luân Đôn – Hà Nội",
+      "origin": "kntt-schematic-svg",
+      "mime": "image/svg+xml",
+      "bytes": 4713,
+      "sha256": "68f9db05a5c8341c012e6c8b09f88ace9412931fb605128b450546629cbfd4a9"
+    },
+    {
+      "id": "fig-nui-tre-nui-gia.svg",
+      "type": "image",
+      "path": "./assets/figures/fig-nui-tre-nui-gia.svg",
+      "alt": "So sánh Núi trẻ và Núi già dưới tác động đồng thời của nội sinh và ngoại sinh",
+      "origin": "kntt-schematic-svg",
+      "mime": "image/svg+xml",
+      "bytes": 3306,
+      "sha256": "da1de440c37853d6c6d5960a8a6ce31a285117e2f95d2ac5341cc70e22b63786"
+    }
+  ]
+}
