@@ -1,0 +1,52 @@
+{
+  "id": "lsdl6-kntt-term1",
+  "title": "Lịch sử & Địa lí 6 · Học kì I (Kết nối tri thức với cuộc sống)",
+  "grade": 6,
+  "term": 1,
+  "textbook": "Kết nối tri thức với cuộc sống (KNTT)",
+  "student": "Ngọc Diệp",
+  "units": [
+    {
+      "id": "ls-b9",
+      "subject": "lichsu",
+      "code": "Sử · Bài 9",
+      "title": "Trung Quốc từ thời cổ đại đến thế kỉ VII",
+      "summary": "Điều kiện tự nhiên lưu vực sông Hoàng Hà – Trường Giang, Tần Thủy Hoàng thống nhất Trung Quốc (221 TCN), xã hội phong kiến địa chủ – tá điền, danh y Biển Thước và chữ giáp cốt – kim văn."
+    },
+    {
+      "id": "ls-b10",
+      "subject": "lichsu",
+      "code": "Sử · Bài 10",
+      "title": "Hy Lạp và La Mã cổ đại",
+      "summary": "Điều kiện tự nhiên đồi núi và bờ biển nhiều vũng vịnh, kinh tế thủ công nghiệp – thương nghiệp, nền dân chủ chủ nô A-ten, Cộng hòa → Đế chế La Mã, chữ cái La-tinh và bỏ phiếu kín."
+    },
+    {
+      "id": "dl-c1",
+      "subject": "dialy",
+      "code": "Địa · Chủ đề 1",
+      "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+      "summary": "Trái Đất hình cầu tự quay từ Tây sang Đông; 3 hệ quả: ngày đêm luân phiên, giờ trên Trái Đất (múi giờ Luân Đôn 0 – Hà Nội +7), sự lệch hướng chuyển động."
+    },
+    {
+      "id": "dl-c2",
+      "subject": "dialy",
+      "code": "Địa · Chủ đề 2",
+      "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
+      "summary": "3 lớp cấu tạo từ ngoài vào trong (Vỏ, Man-ti, Nhân), độ dày và trạng thái vật chất; 7 địa mảng lớn, hướng dịch chuyển xô vào nhau / tách xa nhau và hệ quả."
+    },
+    {
+      "id": "dl-c3",
+      "subject": "dialy",
+      "code": "Địa · Chủ đề 3",
+      "title": "Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi",
+      "summary": "Phân biệt quá trình nội sinh và ngoại sinh; tác động đồng thời lâu dài trong hiện tượng tạo núi; đặc điểm núi trẻ và núi già; ví dụ tác động ngoại lực."
+    },
+    {
+      "id": "dl-c4",
+      "subject": "dialy",
+      "code": "Địa · Chủ đề 4",
+      "title": "Núi lửa và động đất",
+      "summary": "Khái niệm, nguyên nhân và hậu quả của núi lửa, động đất; vì sao quanh vùng núi lửa đã tắt dân cư đông đúc; thảm họa Vesuvius – Pompeii năm 79; biện pháp phòng chống động đất."
+    }
+  ]
+}

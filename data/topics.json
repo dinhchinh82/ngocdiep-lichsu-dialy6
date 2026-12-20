@@ -1,0 +1,54 @@
+{
+  "themes": [
+    { "id": "tq-codai", "title": "Trung Quốc cổ đại & nhà Tần" },
+    { "id": "hl-lm-codai", "title": "Hy Lạp & La Mã cổ đại" },
+    { "id": "tu-quay-mui-gio", "title": "Tự quay quanh trục & Múi giờ" },
+    { "id": "cau-tao-dia-mang", "title": "Cấu tạo Trái Đất & 7 Địa mảng" },
+    { "id": "noi-ngoai-sinh", "title": "Nội sinh, Ngoại sinh & Tạo núi" },
+    { "id": "nui-lua-dong-dat", "title": "Núi lửa & Động đất" }
+  ],
+  "concepts": [
+    {
+      "id": "tq-codai",
+      "subject": "lichsu",
+      "title": "Trung Quốc cổ đại: Hoàng Hà – Trường Giang & Nhà Tần (221 TCN)",
+      "summary": "Hai con sông lớn quyết định sự hình thành nền văn minh Trung Quốc là <strong>sông Hoàng Hà</strong> và <strong>sông Trường Giang</strong>. Năm <strong>221 TCN</strong>, <strong>Tần Thủy Hoàng (Doanh Chính)</strong> thống nhất Trung Quốc, lập triều đại phong kiến đầu tiên với 2 giai cấp cơ bản: <strong>địa chủ</strong> và <strong>nông dân lĩnh canh (tá điền)</strong>.",
+      "trap": "Không nhầm giai cấp xã hội phong kiến Trung Quốc (địa chủ – nông dân lĩnh canh/tá điền) với xã hội chiếm hữu nô lệ Hy Lạp – La Mã (chủ nô – nô lệ)."
+    },
+    {
+      "id": "hl-lm-codai",
+      "subject": "lichsu",
+      "title": "Hy Lạp & La Mã cổ đại: Dân chủ A-ten, Cộng hòa → Đế chế & Di sản",
+      "summary": "Địa hình chủ yếu đồi núi, đất khô cằn nhưng bờ biển dài nhiều vũng vịnh kín gió, giàu khoáng sản → <strong>thủ công nghiệp &amp; thương nghiệp</strong> là ngành kinh tế chủ đạo. Hy Lạp duy trì <strong>dân chủ chủ nô</strong> (A-ten: Đại hội nhân dân gồm công dân nam từ 18 tuổi, bỏ phiếu vỏ sò); La Mã chuyển từ <strong>cộng hòa sang đế chế</strong> (từ cuối thế kỉ I TCN đến thế kỉ V). Di sản nổi bật: <strong>chữ cái La-tinh</strong> (La Mã) và <strong>bỏ phiếu kín</strong> (Hy Lạp).",
+      "trap": "Phụ nữ, kiều dân và nô lệ ở A-ten hoàn toàn KHÔNG có quyền công dân nên đó là nền “dân chủ chủ nô”, chưa phải dân chủ cho toàn dân."
+    },
+    {
+      "id": "tu-quay-mui-gio",
+      "subject": "dialy",
+      "title": "Chuyển động tự quay quanh trục & Tính múi giờ",
+      "summary": "Trái Đất hình cầu và tự quay quanh trục theo hướng <strong>Tây sang Đông</strong> sinh ra 3 hệ quả: <strong>ngày đêm luân phiên</strong>, <strong>giờ trên Trái Đất</strong> (24 múi giờ), và <strong>sự lệch hướng vật chuyển động</strong>. Hà Nội (múi +7) sớm hơn Luân Đôn (múi 0) 7 tiếng: Luân Đôn 9 giờ → Hà Nội <strong>16 giờ chiều</strong>.",
+      "trap": "Luôn cộng 7 giờ khi đổi từ Luân Đôn sang Hà Nội (vì Việt Nam ở phía Đông kinh tuyến gốc), không được trừ nhầm!"
+    },
+    {
+      "id": "cau-tao-dia-mang",
+      "subject": "dialy",
+      "title": "3 Lớp Trái Đất & 7 Địa mảng kiến tạo",
+      "summary": "Từ ngoài vào trong: <strong>Vỏ</strong> (5–70 km, rắn chắc, tối đa ~1000°C), <strong>Man-ti</strong> (quánh dẻo → rắn), <strong>Nhân</strong> (~3400 km, lỏng → rắn). Lớp vỏ chia thành <strong>7 địa mảng lớn</strong> và một số mảng nhỏ, di chuyển rất chậm theo hướng xô vào nhau hoặc tách xa nhau. <strong>Việt Nam nằm trên mảng Âu – Á</strong>.",
+      "trap": "Mảng Bắc Mỹ và Âu – Á đang TÁCH XA nhau (không phải xô vào nhau). Việt Nam thuộc mảng Âu – Á (không phải mảng Thái Bình Dương)."
+    },
+    {
+      "id": "noi-ngoai-sinh",
+      "subject": "dialy",
+      "title": "Nội sinh, Ngoại sinh & Núi trẻ – Núi già",
+      "summary": "<strong>Nội sinh</strong> xảy ra bên trong lòng Trái Đất (nâng cao, uốn nếp, đứt gãy, tạo núi); <strong>Ngoại sinh</strong> xảy ra bên ngoài bề mặt (phá hủy, bào mòn, bồi tụ). Tạo núi là kết quả tác động <strong>lâu dài, liên tục và đồng thời</strong> của cả hai lực. <strong>Núi trẻ</strong> (hàng chục triệu năm): đỉnh nhọn, sườn dốc, thung lũng sâu. <strong>Núi già</strong> (hàng trăm triệu năm): bị ngoại sinh bào mòn mạnh → đỉnh tròn, sườn thoải, thung lũng rộng.",
+      "trap": "Không nghĩ núi chỉ do nội lực tạo ra mà không có ngoại lực: hai quá trình luôn diễn ra đồng thời!"
+    },
+    {
+      "id": "nui-lua-dong-dat",
+      "subject": "dialy",
+      "title": "Núi lửa, Động đất & Biện pháp phòng tránh",
+      "summary": "<strong>Núi lửa</strong> là nơi vỏ Trái Đất bị đứt gãy, mắc-ma theo khe nứt phun trào lên bề mặt. <strong>Động đất</strong> là sự rung chuyển đột ngột, mạnh mẽ của vỏ Trái Đất do dịch chuyển địa mảng và hoạt động núi lửa. Quanh vùng núi lửa đã tắt dân cư đông đúc vì <strong>đất đai màu mỡ</strong> (tro bụi phong hóa giàu dinh dưỡng).",
+      "trap": "Núi lửa phun trào thường diễn ra bất ngờ, mạnh mẽ (như Vesuvius chôn vùi Pompeii năm 79 chỉ trong 1 ngày), không phải diễn ra rất chậm hàng vài năm."
+    }
+  ]
+}

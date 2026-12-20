@@ -1,0 +1,1426 @@
+[
+  {
+    "id": "m6-ls-01",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b9"
+    ],
+    "topicIds": [
+      "tq-codai"
+    ],
+    "difficulty": "medium",
+    "prompt": "Khẳng định nào sau đây KHÔNG đúng về lịch sử Trung Quốc từ thời cổ đại đến thế kỉ VII?",
+    "options": [
+      {
+        "id": "m6-ls-01:opt0",
+        "text": "Sông Hoàng Hà và Trường Giang đóng vai trò quyết định đến sự hình thành văn minh."
+      },
+      {
+        "id": "m6-ls-01:opt1",
+        "text": "Tần Thủy Hoàng thống nhất Trung Quốc năm 221 TCN, lập triều đại phong kiến đầu tiên."
+      },
+      {
+        "id": "m6-ls-01:opt2",
+        "text": "Xã hội phong kiến thời Tần gồm hai giai cấp cơ bản là chủ nô và nô lệ."
+      },
+      {
+        "id": "m6-ls-01:opt3",
+        "text": "Chữ viết sớm nhất khắc trên mai rùa, xương thú (giáp cốt), sau khắc trên đồ đồng đỏ (kim văn)."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-01:opt2"
+      ]
+    },
+    "explanationVi": "Phương án C sai: hai giai cấp cơ bản thời Tần là địa chủ và nông dân lĩnh canh (tá điền), không phải chủ nô và nô lệ.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 1"
+    }
+  },
+  {
+    "id": "m6-ls-02",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b9"
+    ],
+    "topicIds": [
+      "tq-codai"
+    ],
+    "difficulty": "basic",
+    "prompt": "Hai giai cấp cơ bản nào đã hình thành rõ nét khi xã hội phong kiến Trung Quốc được xác lập dưới thời nhà Tần?",
+    "options": [
+      {
+        "id": "m6-ls-02:opt0",
+        "text": "Địa chủ và nông dân lĩnh canh (tá điền)."
+      },
+      {
+        "id": "m6-ls-02:opt1",
+        "text": "Công dân nam và kiều dân."
+      },
+      {
+        "id": "m6-ls-02:opt2",
+        "text": "Quý tộc và nô lệ."
+      },
+      {
+        "id": "m6-ls-02:opt3",
+        "text": "Thương nhân và thợ thủ công."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-02:opt0"
+      ]
+    },
+    "explanationVi": "Địa chủ và nông dân lĩnh canh (tá điền) là hai giai cấp cơ bản của xã hội phong kiến Trung Quốc.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 2"
+    }
+  },
+  {
+    "id": "m6-ls-03",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b9"
+    ],
+    "topicIds": [
+      "tq-codai"
+    ],
+    "difficulty": "basic",
+    "prompt": "Sự ra đời phương pháp bắt mạch của Danh y Biển Thước có giá trị lâu dài nhất là gì?",
+    "options": [
+      {
+        "id": "m6-ls-03:opt0",
+        "text": "Đặt tiền đề quan trọng cho phương pháp chẩn đoán của nền Đông y truyền lại đến ngày nay."
+      },
+      {
+        "id": "m6-ls-03:opt1",
+        "text": "Thay thế hoàn toàn việc trồng trọt ven sông Hoàng Hà."
+      },
+      {
+        "id": "m6-ls-03:opt2",
+        "text": "Giúp Tần Thủy Hoàng xây dựng Vạn Lí Trường Thành."
+      },
+      {
+        "id": "m6-ls-03:opt3",
+        "text": "Giúp chế tạo la bàn đi biển."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-03:opt0"
+      ]
+    },
+    "explanationVi": "Phương pháp bắt mạch của Biển Thước đặt nền tảng quan trọng cho chẩn đoán bệnh trong Đông y suốt hàng nghìn năm.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 3"
+    }
+  },
+  {
+    "id": "m6-ls-04",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b9"
+    ],
+    "topicIds": [
+      "tq-codai"
+    ],
+    "difficulty": "basic",
+    "prompt": "Loại chữ viết nào của người Trung Quốc cổ đại ra đời sau chữ giáp cốt và thường được đúc hoặc khắc trên đồ đồng đỏ?",
+    "options": [
+      {
+        "id": "m6-ls-04:opt0",
+        "text": "Chữ kim văn."
+      },
+      {
+        "id": "m6-ls-04:opt1",
+        "text": "Chữ cái La-tinh."
+      },
+      {
+        "id": "m6-ls-04:opt2",
+        "text": "Chữ Quốc ngữ."
+      },
+      {
+        "id": "m6-ls-04:opt3",
+        "text": "Chữ hình nêm."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-04:opt0"
+      ]
+    },
+    "explanationVi": "Chữ kim văn được đúc hoặc khắc trên đồ đồng đỏ, ra đời sau chữ giáp cốt.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 4"
+    }
+  },
+  {
+    "id": "m6-ls-05",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b9"
+    ],
+    "topicIds": [
+      "tq-codai"
+    ],
+    "difficulty": "advanced",
+    "prompt": "Khi so sánh vị trí hình thành văn minh Trung Quốc (Bài 9) và Hy Lạp – La Mã (Bài 10), điểm khác biệt lớn nhất về địa lí tự nhiên là gì?",
+    "options": [
+      {
+        "id": "m6-ls-05:opt0",
+        "text": "Trung Quốc gắn với lưu vực hai con sông lớn đồng bằng phù sa; Hy Lạp – La Mã chủ yếu đồi núi khô cằn nhưng bờ biển dài, nhiều vũng vịnh sâu kín gió."
+      },
+      {
+        "id": "m6-ls-05:opt1",
+        "text": "Trung Quốc nằm trên bán đảo Địa Trung Hải; Hy Lạp nằm ven sông Hoàng Hà."
+      },
+      {
+        "id": "m6-ls-05:opt2",
+        "text": "Cả hai đều không có biển và không có sông lớn."
+      },
+      {
+        "id": "m6-ls-05:opt3",
+        "text": "Hy Lạp có đồng bằng phù sa rộng gấp nhiều lần Trung Quốc."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-05:opt0"
+      ]
+    },
+    "explanationVi": "Sự đối lập giữa văn minh sông lớn (Trung Quốc) và văn minh ven biển bán đảo (Hy Lạp – La Mã) là trục so sánh cốt lõi của HK I.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 5"
+    }
+  },
+  {
+    "id": "m6-ls-06",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b9"
+    ],
+    "topicIds": [
+      "tq-codai"
+    ],
+    "difficulty": "basic",
+    "prompt": "Tượng binh mã bằng đất nung nổi tiếng thế giới được phát hiện tại di tích lịch sử nào của Trung Quốc cổ đại?",
+    "options": [
+      {
+        "id": "m6-ls-06:opt0",
+        "text": "Lăng mộ Tần Thủy Hoàng."
+      },
+      {
+        "id": "m6-ls-06:opt1",
+        "text": "Đền Pác-tê-nông."
+      },
+      {
+        "id": "m6-ls-06:opt2",
+        "text": "Đấu trường Cô-li-dê."
+      },
+      {
+        "id": "m6-ls-06:opt3",
+        "text": "Thành phố cổ Pompeii."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-06:opt0"
+      ]
+    },
+    "explanationVi": "Đội quân đất nung trong lăng mộ Tần Thủy Hoàng là công trình điêu khắc – kiến trúc nổi tiếng SGK KNTT Bài 9.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 6"
+    }
+  },
+  {
+    "id": "m6-ls-07",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b10"
+    ],
+    "topicIds": [
+      "hl-lm-codai"
+    ],
+    "difficulty": "medium",
+    "prompt": "Nhận định nào sau đây KHÔNG đúng về nền dân chủ cổ đại ở thành bang A-ten (Hy Lạp)?",
+    "options": [
+      {
+        "id": "m6-ls-07:opt0",
+        "text": "Quyền lực tối cao thuộc về Đại hội nhân dân."
+      },
+      {
+        "id": "m6-ls-07:opt1",
+        "text": "Bầu cử quan chức bằng bỏ phiếu hoặc bốc thăm (như bỏ phiếu vỏ sò)."
+      },
+      {
+        "id": "m6-ls-07:opt2",
+        "text": "Phụ nữ, kiều dân và nô lệ đều có quyền ứng cử và bỏ phiếu bình đẳng."
+      },
+      {
+        "id": "m6-ls-07:opt3",
+        "text": "Bản chất là nền “dân chủ chủ nô”."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-07:opt2"
+      ]
+    },
+    "explanationVi": "Phương án C sai: phụ nữ, kiều dân và nô lệ hoàn toàn không có quyền công dân ở A-ten.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 7"
+    }
+  },
+  {
+    "id": "m6-ls-08",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b10"
+    ],
+    "topicIds": [
+      "hl-lm-codai"
+    ],
+    "difficulty": "medium",
+    "prompt": "Vì sao thể chế nhà nước La Mã cổ đại được xem là có sự thay đổi rõ rệt so với Hy Lạp cổ đại?",
+    "options": [
+      {
+        "id": "m6-ls-08:opt0",
+        "text": "Vì Hy Lạp duy trì nền dân chủ suốt thời cổ đại, còn La Mã chuyển từ thể chế cộng hòa sang đế chế (cuối TK I TCN – TK V)."
+      },
+      {
+        "id": "m6-ls-08:opt1",
+        "text": "Vì La Mã chưa bao giờ có hoàng đế."
+      },
+      {
+        "id": "m6-ls-08:opt2",
+        "text": "Vì Hy Lạp do Tần Thủy Hoàng cai trị."
+      },
+      {
+        "id": "m6-ls-08:opt3",
+        "text": "Vì cả hai đều không có cơ quan nhà nước."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-08:opt0"
+      ]
+    },
+    "explanationVi": "Hy Lạp duy trì dân chủ suốt thời cổ đại; La Mã chuyển từ cộng hòa sang đế chế quân chủ đứng đầu là hoàng đế.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 8"
+    }
+  },
+  {
+    "id": "m6-ls-09",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b10"
+    ],
+    "topicIds": [
+      "hl-lm-codai"
+    ],
+    "difficulty": "advanced",
+    "prompt": "Cặp di sản nào sau đây ghép ĐÚNG cả nguồn gốc cổ đại lẫn ứng dụng thực tiễn tại Việt Nam hiện nay?",
+    "options": [
+      {
+        "id": "m6-ls-09:opt0",
+        "text": "Chữ cái La-tinh (La Mã cổ đại) → Chữ Quốc ngữ; Bỏ phiếu kín (Hy Lạp cổ đại) → Bầu cử Quốc hội, HĐND, ban cán sự lớp."
+      },
+      {
+        "id": "m6-ls-09:opt1",
+        "text": "Chữ giáp cốt (Hy Lạp) → Chữ Quốc ngữ; Bỏ phiếu vỏ sò (Trung Quốc) → Bầu Quốc hội."
+      },
+      {
+        "id": "m6-ls-09:opt2",
+        "text": "Chữ cái La-tinh (Trung Quốc) → Đông y; Bắt mạch (La Mã) → Bầu cử lớp trưởng."
+      },
+      {
+        "id": "m6-ls-09:opt3",
+        "text": "Chữ kim văn (La Mã) → Bảng chữ cái quốc tế; Cộng hòa (Trung Quốc) → Xóa mù chữ."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-09:opt0"
+      ]
+    },
+    "explanationVi": "Đúng tuyệt đối theo Đề cương Lịch sử Câu 10: Chữ cái La-tinh (La Mã) → Chữ Quốc ngữ; Bỏ phiếu kín (Hy Lạp – vỏ sò A-ten) → bầu cử các cấp và lớp học.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 9"
+    }
+  },
+  {
+    "id": "m6-ls-10",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b10"
+    ],
+    "topicIds": [
+      "hl-lm-codai"
+    ],
+    "difficulty": "basic",
+    "prompt": "Nhờ nguồn tài nguyên khoáng sản phong phú và nhiều hải cảng sâu kín gió, ngành kinh tế chủ đạo của Hy Lạp và La Mã cổ đại là:",
+    "options": [
+      {
+        "id": "m6-ls-10:opt0",
+        "text": "Thủ công nghiệp và thương nghiệp."
+      },
+      {
+        "id": "m6-ls-10:opt1",
+        "text": "Trồng lúa nước thuần túy."
+      },
+      {
+        "id": "m6-ls-10:opt2",
+        "text": "Săn bắt voi ma-mút."
+      },
+      {
+        "id": "m6-ls-10:opt3",
+        "text": "Khai thác than đá công nghiệp hiện đại."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-10:opt0"
+      ]
+    },
+    "explanationVi": "Thủ công nghiệp và thương nghiệp phát triển rực rỡ nhất ở Hy Lạp và La Mã cổ đại.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 10"
+    }
+  },
+  {
+    "id": "m6-ls-11",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b10"
+    ],
+    "topicIds": [
+      "hl-lm-codai"
+    ],
+    "difficulty": "basic",
+    "prompt": "Từ cuối thế kỉ I TCN đến thế kỉ V, người đứng đầu nhà nước Đế chế La Mã cổ đại mang danh hiệu gì?",
+    "options": [
+      {
+        "id": "m6-ls-11:opt0",
+        "text": "Hoàng đế."
+      },
+      {
+        "id": "m6-ls-11:opt1",
+        "text": "Đại hội nhân dân."
+      },
+      {
+        "id": "m6-ls-11:opt2",
+        "text": "Địa chủ."
+      },
+      {
+        "id": "m6-ls-11:opt3",
+        "text": "Danh y."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-11:opt0"
+      ]
+    },
+    "explanationVi": "Từ cuối thế kỉ I TCN đến thế kỉ V, thể chế quân chủ được xác lập ở La Mã, đứng đầu là hoàng đế.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 11"
+    }
+  },
+  {
+    "id": "m6-ls-12",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "ls-b10"
+    ],
+    "topicIds": [
+      "hl-lm-codai"
+    ],
+    "difficulty": "medium",
+    "prompt": "Bộ lịch 1 năm có 365 ngày và 1/4 ngày (4 năm nhuận 1 ngày) mà thế giới ngày nay đang dùng (Dương lịch) bắt nguồn từ thành tựu của nền văn minh nào?",
+    "options": [
+      {
+        "id": "m6-ls-12:opt0",
+        "text": "La Mã cổ đại (kế thừa lịch cổ đại phương Đông và Hy Lạp)."
+      },
+      {
+        "id": "m6-ls-12:opt1",
+        "text": "Nhà Tần ở Trung Quốc."
+      },
+      {
+        "id": "m6-ls-12:opt2",
+        "text": "Xã hội nguyên thủy."
+      },
+      {
+        "id": "m6-ls-12:opt3",
+        "text": "Bầu cử vỏ sò A-ten."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-ls-12:opt0"
+      ]
+    },
+    "explanationVi": "Dương lịch (lịch Giu-li-an) là một thành tựu khoa học tiêu biểu của La Mã cổ đại (SGK KNTT Bài 10).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Câu 12"
+    }
+  },
+  {
+    "id": "m6-ls-tf1",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_tf",
+    "kind": "tf_group",
+    "groupId": "grp-m6-ls-1",
+    "unitIds": [
+      "ls-b9",
+      "ls-b10"
+    ],
+    "topicIds": [
+      "tq-codai",
+      "hl-lm-codai"
+    ],
+    "difficulty": "advanced",
+    "prompt": "Đọc đoạn tổng kết về văn minh cổ đại phương Đông (Trung Quốc) và phương Tây (Hy Lạp – La Mã) bên cạnh. Chọn Đúng hoặc Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trung Quốc cổ đại hình thành trên lưu vực Hoàng Hà và Trường Giang, xác lập chế độ phong kiến từ năm 221 TCN dưới thời Tần Thủy Hoàng."
+      },
+      {
+        "id": "b",
+        "text": "Ở thành bang A-ten, chỉ công dân nam từ 18 tuổi trở lên mới có quyền tham gia Đại hội nhân dân."
+      },
+      {
+        "id": "c",
+        "text": "Bảng chữ cái La-tinh chỉ được dùng ở châu Âu, hoàn toàn không liên quan đến Chữ Quốc ngữ của Việt Nam."
+      },
+      {
+        "id": "d",
+        "text": "Ở La Mã cổ đại, nhà nước đã chuyển từ thể chế cộng hòa sang đế chế quân chủ từ cuối thế kỉ I TCN đến thế kỉ V."
+      }
+    ],
+    "answerSpec": {
+      "type": "tf-group",
+      "answers": {
+        "a": true,
+        "b": true,
+        "c": false,
+        "d": true
+      },
+      "scoringCurve": {
+        "0": 0,
+        "1": 0.1,
+        "2": 0.25,
+        "3": 0.5,
+        "4": 1
+      }
+    },
+    "explanationVi": "a) Đúng; b) Đúng; c) Sai (Chữ Quốc ngữ Việt Nam được tạo dựng trực tiếp từ hệ chữ cái La-tinh ghép với thanh điệu tiếng Việt); d) Đúng.",
+    "maxPoints": 1,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Đúng/Sai 1"
+    }
+  },
+  {
+    "id": "m6-ls-tf2",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "lichsu",
+    "skill": "lichsu_tf",
+    "kind": "tf_group",
+    "groupId": "grp-m6-ls-2",
+    "unitIds": [
+      "ls-b9",
+      "ls-b10"
+    ],
+    "topicIds": [
+      "tq-codai",
+      "hl-lm-codai"
+    ],
+    "difficulty": "medium",
+    "prompt": "Xét các nhận định sau về các thành tựu và tổ chức xã hội thời cổ đại (bên cạnh). Chọn Đúng hoặc Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Chữ giáp cốt khắc trên mai rùa, xương thú là chữ viết sớm nhất của Trung Quốc cổ đại."
+      },
+      {
+        "id": "b",
+        "text": "Danh y Biển Thước là người đặt tiền đề cho phương pháp bắt mạch trong Đông y."
+      },
+      {
+        "id": "c",
+        "text": "Thủ công nghiệp và thương nghiệp là ngành kinh tế chủ đạo của Hy Lạp và La Mã cổ đại nhờ bờ biển nhiều vũng vịnh sâu kín gió."
+      },
+      {
+        "id": "d",
+        "text": "Trong nền dân chủ A-ten, nô lệ và kiều dân được tham gia bỏ phiếu bằng vỏ sò như mọi công dân nam khác."
+      }
+    ],
+    "answerSpec": {
+      "type": "tf-group",
+      "answers": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "d": false
+      },
+      "scoringCurve": {
+        "0": 0,
+        "1": 0.1,
+        "2": 0.25,
+        "3": 0.5,
+        "4": 1
+      }
+    },
+    "explanationVi": "a) Đúng; b) Đúng; c) Đúng; d) Sai (phụ nữ, kiều dân và nô lệ hoàn toàn không có quyền công dân).",
+    "maxPoints": 1,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Sử · Đúng/Sai 2"
+    }
+  },
+  {
+    "id": "m6-dl-01",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c1"
+    ],
+    "topicIds": [
+      "tu-quay-mui-gio"
+    ],
+    "difficulty": "medium",
+    "prompt": "Nếu một cuộc họp trực tuyến quốc tế diễn ra lúc 16 giờ chiều theo giờ Hà Nội (múi +7), thì đồng nghiệp ở Luân Đôn (múi 0) phải tham dự lúc mấy giờ?",
+    "options": [
+      {
+        "id": "m6-dl-01:opt0",
+        "text": "9 giờ sáng cùng ngày."
+      },
+      {
+        "id": "m6-dl-01:opt1",
+        "text": "23 giờ đêm cùng ngày."
+      },
+      {
+        "id": "m6-dl-01:opt2",
+        "text": "16 giờ chiều cùng ngày."
+      },
+      {
+        "id": "m6-dl-01:opt3",
+        "text": "2 giờ sáng hôm sau."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-01:opt0"
+      ]
+    },
+    "explanationVi": "Luân Đôn chậm hơn Hà Nội 7 tiếng: 16 − 7 = 9 giờ sáng cùng ngày.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 1"
+    }
+  },
+  {
+    "id": "m6-dl-02",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c1"
+    ],
+    "topicIds": [
+      "tu-quay-mui-gio"
+    ],
+    "difficulty": "basic",
+    "prompt": "Ba hệ quả địa lí của chuyển động Trái Đất tự quay quanh trục là:",
+    "options": [
+      {
+        "id": "m6-dl-02:opt0",
+        "text": "Ngày đêm luân phiên; giờ trên Trái Đất; sự lệch hướng của vật chuyển động."
+      },
+      {
+        "id": "m6-dl-02:opt1",
+        "text": "Động đất; núi lửa; hiện tượng tạo núi."
+      },
+      {
+        "id": "m6-dl-02:opt2",
+        "text": "Nội sinh; ngoại sinh; bồi tụ phù sa."
+      },
+      {
+        "id": "m6-dl-02:opt3",
+        "text": "7 địa mảng lớn; vực sâu; núi trẻ."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-02:opt0"
+      ]
+    },
+    "explanationVi": "Khớp nguyên văn Đề cương Địa lí Câu 1.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 2"
+    }
+  },
+  {
+    "id": "m6-dl-03",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c2"
+    ],
+    "topicIds": [
+      "cau-tao-dia-mang"
+    ],
+    "difficulty": "basic",
+    "prompt": "Trong các phát biểu sau về cấu tạo Trái Đất, phát biểu nào KHÔNG chính xác?",
+    "options": [
+      {
+        "id": "m6-dl-03:opt0",
+        "text": "Từ ngoài vào trong gồm 3 lớp: Vỏ Trái Đất, man-ti và nhân."
+      },
+      {
+        "id": "m6-dl-03:opt1",
+        "text": "Lớp vỏ dày 5–70 km, rắn chắc, nhiệt độ tối đa khoảng 1000°C."
+      },
+      {
+        "id": "m6-dl-03:opt2",
+        "text": "Lớp nhân dày khoảng 3400 km, trạng thái từ lỏng đến rắn."
+      },
+      {
+        "id": "m6-dl-03:opt3",
+        "text": "Lớp vỏ Trái Đất là lớp dày nhất và nóng nhất trong 3 lớp."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-03:opt3"
+      ]
+    },
+    "explanationVi": "Phương án D sai: lớp vỏ là lớp MỎNG nhất (5–70 km) và có nhiệt độ thấp hơn man-ti và nhân.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 3"
+    }
+  },
+  {
+    "id": "m6-dl-04",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c2"
+    ],
+    "topicIds": [
+      "cau-tao-dia-mang"
+    ],
+    "difficulty": "advanced",
+    "prompt": "Dựa vào lược đồ 7 địa mảng lớn, nhận định nào sau đây ĐÚNG về cả ba vị trí: Việt Nam, cặp Bắc Mỹ – Âu Á, và cặp Nam Mỹ – Phi?",
+    "options": [
+      {
+        "id": "m6-dl-04:opt0",
+        "text": "Việt Nam thuộc mảng Âu – Á; Bắc Mỹ & Âu – Á tách xa nhau; Nam Mỹ & Phi tách xa nhau."
+      },
+      {
+        "id": "m6-dl-04:opt1",
+        "text": "Việt Nam thuộc mảng Thái Bình Dương; Bắc Mỹ & Âu – Á xô vào nhau; Nam Mỹ & Phi tách xa nhau."
+      },
+      {
+        "id": "m6-dl-04:opt2",
+        "text": "Việt Nam thuộc mảng Âu – Á; Bắc Mỹ & Âu – Á xô vào nhau; Nam Mỹ & Phi xô vào nhau."
+      },
+      {
+        "id": "m6-dl-04:opt3",
+        "text": "Việt Nam thuộc mảng Ấn Độ – Ô-xtrây-li-a; cả hai cặp kia đều đứng yên."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-04:opt0"
+      ]
+    },
+    "explanationVi": "Việt Nam nằm trên mảng Âu – Á; cặp Bắc Mỹ – Âu Á và cặp Nam Mỹ – Phi đều đang tách xa nhau ở giữa Đại Tây Dương.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 4"
+    }
+  },
+  {
+    "id": "m6-dl-05",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c2"
+    ],
+    "topicIds": [
+      "cau-tao-dia-mang"
+    ],
+    "difficulty": "basic",
+    "prompt": "Hiện tượng nào xảy ra tại nơi hai địa mảng xô vào nhau?",
+    "options": [
+      {
+        "id": "m6-dl-05:opt0",
+        "text": "Lớp đất đá bị dồn ép, uốn lên tạo thành các dãy núi, kèm động đất và núi lửa."
+      },
+      {
+        "id": "m6-dl-05:opt1",
+        "text": "Không hề làm thay đổi địa hình."
+      },
+      {
+        "id": "m6-dl-05:opt2",
+        "text": "Chỉ sinh ra gió và mưa phùn."
+      },
+      {
+        "id": "m6-dl-05:opt3",
+        "text": "Làm Trái Đất ngừng tự quay quanh trục."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-05:opt0"
+      ]
+    },
+    "explanationVi": "Hai địa mảng xô vào nhau làm đất đá bị dồn ép, uốn nếp tạo dãy núi cao, vực sâu, kèm động đất và núi lửa.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 5"
+    }
+  },
+  {
+    "id": "m6-dl-06",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c3"
+    ],
+    "topicIds": [
+      "noi-ngoai-sinh"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điểm khác biệt cơ bản về nơi xảy ra giữa quá trình nội sinh và quá trình ngoại sinh là gì?",
+    "options": [
+      {
+        "id": "m6-dl-06:opt0",
+        "text": "Nội sinh xảy ra bên trong lòng Trái Đất; ngoại sinh xảy ra ở bên ngoài, trên bề mặt Trái Đất."
+      },
+      {
+        "id": "m6-dl-06:opt1",
+        "text": "Nội sinh xảy ra trên bề mặt; ngoại sinh xảy ra ở lớp nhân."
+      },
+      {
+        "id": "m6-dl-06:opt2",
+        "text": "Cả hai đều chỉ xảy ra ngoài không gian vũ trụ."
+      },
+      {
+        "id": "m6-dl-06:opt3",
+        "text": "Cả hai đều chỉ xảy ra dưới đáy biển."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-06:opt0"
+      ]
+    },
+    "explanationVi": "Nội sinh = bên trong lòng Trái Đất; Ngoại sinh = bên ngoài, trên bề mặt Trái Đất (Đề cương Địa lí Câu 11 & 12).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 6"
+    }
+  },
+  {
+    "id": "m6-dl-07",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c3"
+    ],
+    "topicIds": [
+      "noi-ngoai-sinh"
+    ],
+    "difficulty": "advanced",
+    "prompt": "Khi so sánh hai dãy núi A (đỉnh nhọn, sườn dốc, thung lũng sâu) và B (đỉnh tròn, sườn thoải, thung lũng rộng), kết luận nào đúng nhất?",
+    "options": [
+      {
+        "id": "m6-dl-07:opt0",
+        "text": "A là núi trẻ (hàng chục triệu năm), B là núi già (hàng trăm triệu năm) đã chịu tác động bào mòn mạnh của ngoại sinh."
+      },
+      {
+        "id": "m6-dl-07:opt1",
+        "text": "A là núi già, B là núi trẻ mới hình thành."
+      },
+      {
+        "id": "m6-dl-07:opt2",
+        "text": "Cả A và B đều không chịu tác động của ngoại sinh."
+      },
+      {
+        "id": "m6-dl-07:opt3",
+        "text": "B cao hơn A vì được ngoại sinh nâng lên liên tục."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-07:opt0"
+      ]
+    },
+    "explanationVi": "Núi trẻ: đỉnh nhọn, sườn dốc, thung lũng sâu; Núi già: đỉnh tròn, sườn thoải, thung lũng rộng do ngoại sinh bào mòn lâu dài.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 7"
+    }
+  },
+  {
+    "id": "m6-dl-08",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c3"
+    ],
+    "topicIds": [
+      "noi-ngoai-sinh"
+    ],
+    "difficulty": "basic",
+    "prompt": "Quá trình tạo núi là kết quả của sự tác động như thế nào giữa nội lực và ngoại lực?",
+    "options": [
+      {
+        "id": "m6-dl-08:opt0",
+        "text": "Lâu dài, liên tục và đồng thời của nội lực, ngoại lực."
+      },
+      {
+        "id": "m6-dl-08:opt1",
+        "text": "Đột ngột trong một ngày duy nhất."
+      },
+      {
+        "id": "m6-dl-08:opt2",
+        "text": "Chỉ do ngoại lực bào mòn."
+      },
+      {
+        "id": "m6-dl-08:opt3",
+        "text": "Không có sự tham gia của nội lực."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-08:opt0"
+      ]
+    },
+    "explanationVi": "Quá trình tạo núi là kết quả tác động lâu dài, liên tục và đồng thời của nội lực và ngoại lực (Đề cương Địa lí Câu 16).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 8"
+    }
+  },
+  {
+    "id": "m6-dl-09",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c4"
+    ],
+    "topicIds": [
+      "nui-lua-dong-dat"
+    ],
+    "difficulty": "basic",
+    "prompt": "Biểu hiện đặc trưng của hiện tượng động đất là gì?",
+    "options": [
+      {
+        "id": "m6-dl-09:opt0",
+        "text": "Sự rung chuyển đột ngột, mạnh mẽ của vỏ Trái Đất."
+      },
+      {
+        "id": "m6-dl-09:opt1",
+        "text": "Mắc-ma chảy chậm dưới đáy biển không gây rung chấn."
+      },
+      {
+        "id": "m6-dl-09:opt2",
+        "text": "Gió thổi cát tạo đụn cát sa mạc."
+      },
+      {
+        "id": "m6-dl-09:opt3",
+        "text": "Sự chênh lệch giờ giữa các kinh tuyến."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-09:opt0"
+      ]
+    },
+    "explanationVi": "Động đất là sự rung chuyển đột ngột, mạnh mẽ của vỏ Trái Đất (Đề cương Địa lí Câu 18).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 9"
+    }
+  },
+  {
+    "id": "m6-dl-10",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c4"
+    ],
+    "topicIds": [
+      "nui-lua-dong-dat"
+    ],
+    "difficulty": "basic",
+    "prompt": "Lí do chính khiến người dân vẫn sinh sống đông đúc quanh các vùng núi lửa đã tắt là:",
+    "options": [
+      {
+        "id": "m6-dl-10:opt0",
+        "text": "Đất đai rất màu mỡ, thuận lợi trồng trọt."
+      },
+      {
+        "id": "m6-dl-10:opt1",
+        "text": "Không bao giờ có mùa đông."
+      },
+      {
+        "id": "m6-dl-10:opt2",
+        "text": "Nằm trên đỉnh núi cao nhất thế giới."
+      },
+      {
+        "id": "m6-dl-10:opt3",
+        "text": "Gần kinh tuyến gốc Luân Đôn."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-10:opt0"
+      ]
+    },
+    "explanationVi": "Đất phong hóa từ tro bụi núi lửa rất màu mỡ nên thu hút dân cư tập trung đông đúc (Đề cương Địa lí Câu 20).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 10"
+    }
+  },
+  {
+    "id": "m6-dl-11",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c4"
+    ],
+    "topicIds": [
+      "nui-lua-dong-dat"
+    ],
+    "difficulty": "basic",
+    "prompt": "Hành động nào sau đây là SAI và gây nguy hiểm khi đang xảy ra động đất?",
+    "options": [
+      {
+        "id": "m6-dl-11:opt0",
+        "text": "Chui xuống gầm bàn vững chắc bảo vệ đầu."
+      },
+      {
+        "id": "m6-dl-11:opt1",
+        "text": "Đứng sát cửa kính lớn, ban công hoặc chạy vào thang máy."
+      },
+      {
+        "id": "m6-dl-11:opt2",
+        "text": "Giữ bình tĩnh và nghe theo hướng dẫn sơ tán khi rung chấn giảm."
+      },
+      {
+        "id": "m6-dl-11:opt3",
+        "text": "Nếu đang ở ngoài trời thì di chuyển ra khu đất trống xa cột điện."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-11:opt1"
+      ]
+    },
+    "explanationVi": "Đứng sát cửa kính, ban công dễ bị kính vỡ/sập tường và đi thang máy dễ bị kẹt mất điện rất nguy hiểm.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 11"
+    }
+  },
+  {
+    "id": "m6-dl-12",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_mcq",
+    "kind": "mcq",
+    "unitIds": [
+      "dl-c4"
+    ],
+    "topicIds": [
+      "nui-lua-dong-dat"
+    ],
+    "difficulty": "basic",
+    "prompt": "Vùng ven bờ của địa mảng nào được mệnh danh là “Vành đai lửa” vì tập trung phần lớn núi lửa và động đất trên Trái Đất?",
+    "options": [
+      {
+        "id": "m6-dl-12:opt0",
+        "text": "Mảng Thái Bình Dương."
+      },
+      {
+        "id": "m6-dl-12:opt1",
+        "text": "Mảng Nam Cực."
+      },
+      {
+        "id": "m6-dl-12:opt2",
+        "text": "Mảng Phi."
+      },
+      {
+        "id": "m6-dl-12:opt3",
+        "text": "Mảng Bắc Mỹ (phía Đông)."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "m6-dl-12:opt0"
+      ]
+    },
+    "explanationVi": "Vành đai lửa Thái Bình Dương nằm quanh ranh giới mảng Thái Bình Dương tiếp giáp với nhiều mảng khác, tập trung nhiều động đất và núi lửa nhất thế giới.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Câu 12"
+    }
+  },
+  {
+    "id": "m6-dl-tf1",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_tf",
+    "kind": "tf_group",
+    "groupId": "grp-m6-dl-1",
+    "unitIds": [
+      "dl-c2",
+      "dl-c4"
+    ],
+    "topicIds": [
+      "cau-tao-dia-mang",
+      "nui-lua-dong-dat"
+    ],
+    "difficulty": "advanced",
+    "prompt": "Quan sát lược đồ 7 địa mảng lớn và liên hệ kiến thức núi lửa – động đất (bên cạnh). Chọn Đúng hoặc Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đới tiếp giáp giữa các mảng kiến tạo (như quanh mảng Thái Bình Dương) là nơi tập trung nhiều núi lửa, động đất và vực sâu."
+      },
+      {
+        "id": "b",
+        "text": "Mảng Bắc Mỹ và mảng Âu – Á đang xô vào nhau tạo nên dãy Hi-ma-lay-a."
+      },
+      {
+        "id": "c",
+        "text": "Núi lửa phun trào là hiện tượng bất ngờ, có thể chôn vùi cả một thành phố chỉ trong thời gian rất ngắn như Pompeii năm 79."
+      },
+      {
+        "id": "d",
+        "text": "Lớp vỏ Trái Đất có 7 mảng kiến tạo lớn và một số địa mảng nhỏ di chuyển rất chậm."
+      }
+    ],
+    "answerSpec": {
+      "type": "tf-group",
+      "answers": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "scoringCurve": {
+        "0": 0,
+        "1": 0.1,
+        "2": 0.25,
+        "3": 0.5,
+        "4": 1
+      }
+    },
+    "explanationVi": "a) Đúng; b) Sai (Bắc Mỹ và Âu – Á đang TÁCH XA nhau; dãy Hi-ma-lay-a do mảng Ấn Độ – Ô-xtrây-li-a xô vào mảng Âu – Á); c) Đúng; d) Đúng.",
+    "maxPoints": 1,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Đúng/Sai 1"
+    }
+  },
+  {
+    "id": "m6-dl-tf2",
+    "revision": 1,
+    "curriculumId": "lsdl6-kntt-term1",
+    "sourceId": "mock06",
+    "subject": "dialy",
+    "skill": "dialy_tf",
+    "kind": "tf_group",
+    "groupId": "grp-m6-dl-2",
+    "unitIds": [
+      "dl-c1",
+      "dl-c3"
+    ],
+    "topicIds": [
+      "tu-quay-mui-gio",
+      "noi-ngoai-sinh"
+    ],
+    "difficulty": "medium",
+    "prompt": "Tổng hợp kiến thức Địa lí 6 Học kì I (bên cạnh). Chọn Đúng hoặc Sai cho mỗi ý:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Mọi nơi trên Trái Đất lần lượt có ngày và đêm kế tiếp nhau vì Trái Đất có dạng hình cầu và tự quay từ Tây sang Đông."
+      },
+      {
+        "id": "b",
+        "text": "Quá trình ngoại sinh làm di chuyển các địa mảng và gây uốn nếp, đứt gãy vỏ Trái Đất."
+      },
+      {
+        "id": "c",
+        "text": "Núi già bị ngoại sinh bào mòn mạnh nên có đỉnh tròn, sườn thoải, thung lũng rộng."
+      },
+      {
+        "id": "d",
+        "text": "Khi Luân Đôn (múi 0) là 9 giờ sáng thì Hà Nội (múi +7) là 16 giờ chiều."
+      }
+    ],
+    "answerSpec": {
+      "type": "tf-group",
+      "answers": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "d": true
+      },
+      "scoringCurve": {
+        "0": 0,
+        "1": 0.1,
+        "2": 0.25,
+        "3": 0.5,
+        "4": 1
+      }
+    },
+    "explanationVi": "a) Đúng; b) Sai (đó là tác động của quá trình NỘI SINH); c) Đúng; d) Đúng.",
+    "maxPoints": 1,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "kntt-mock-bank",
+      "locator": "Đề 6 · Địa · Đúng/Sai 2"
+    }
+  }
+]

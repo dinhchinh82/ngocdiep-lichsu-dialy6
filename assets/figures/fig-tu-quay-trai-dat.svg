@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-labelledby="title-rot desc-rot">
+  <title id="title-rot">Chuyển động tự quay quanh trục của Trái Đất và múi giờ</title>
+  <desc id="desc-rot">Trái Đất hình cầu tự quay quanh trục nghiêng từ Tây sang Đông sinh ra ngày đêm luân phiên và 24 múi giờ (Luân Đôn múi 0 là 9 giờ thì Hà Nội múi +7 là 16 giờ chiều).</desc>
+  <rect width="680" height="340" rx="14" fill="#f2f7f8" stroke="#c8dcdf" stroke-width="2"/>
+  <text x="340" y="28" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#182230">CHUYỂN ĐỘNG TỰ QUAY QUANH TRỤC &amp; MÚI GIỜ TRÊN TRÁI ĐẤT</text>
+
+  <!-- Sun rays on left -->
+  <circle cx="72" cy="146" r="34" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+  <text x="72" y="151" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#7c2d12">MẶT TRỜI</text>
+  <line x1="116" y1="112" x2="178" y2="112" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6 4"/>
+  <line x1="116" y1="146" x2="178" y2="146" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6 4"/>
+  <line x1="116" y1="180" x2="178" y2="180" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6 4"/>
+
+  <!-- Earth circle: day left, night right -->
+  <defs>
+    <clipPath id="earthClip"><circle cx="272" cy="146" r="76"/></clipPath>
+  </defs>
+  <g clip-path="url(#earthClip)">
+    <rect x="196" y="70" width="76" height="152" fill="#e0f2fe"/>
+    <rect x="272" y="70" width="76" height="152" fill="#1e293b"/>
+  </g>
+  <circle cx="272" cy="146" r="76" fill="none" stroke="#0f6b6e" stroke-width="3"/>
+  <!-- Tilted axis -->
+  <line x1="296" y1="54" x2="248" y2="238" stroke="#b45309" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <text x="304" y="64" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#b45309">Cực Bắc</text>
+  <text x="234" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#0369a1">BAN NGÀY</text>
+  <text x="310" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="800" fill="#f8fafc">BAN ĐÊM</text>
+
+  <!-- Rotation arrow West -> East -->
+  <path d="M 224 188 Q 272 208 320 184" fill="none" stroke="#0f7652" stroke-width="3.5"/>
+  <polygon points="324,182 311,179 315,191" fill="#0f7652"/>
+  <text x="272" y="256" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0f7652">Tự quay: TÂY → ĐÔNG (24 giờ / vòng)</text>
+
+  <!-- Timezone comparison card on right -->
+  <rect x="382" y="72" width="274" height="190" rx="14" fill="#ffffff" stroke="#0f6b6e" stroke-width="2"/>
+  <text x="519" y="98" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#0f6b6e">QUY ĐỔI MÚI GIỜ CHUẨN ĐỀ CƯƠNG</text>
+  <rect x="402" y="114" width="104" height="62" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="454" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#1e293b">Luân Đôn (0)</text>
+  <text x="454" y="160" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#0f6b6e">09:00</text>
+
+  <text x="520" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#b45309">+7h →</text>
+
+  <rect x="536" y="114" width="104" height="62" rx="10" fill="#e7f8f0" stroke="#0f7652"/>
+  <text x="588" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#0f7652">Hà Nội (+7)</text>
+  <text x="588" y="160" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#0f7652">16:00</text>
+
+  <text x="519" y="204" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#334155">3 hệ quả tự quay quanh trục:</text>
+  <text x="519" y="222" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#182230">1. Ngày đêm luân phiên  ·  2. Giờ Trái Đất</text>
+  <text x="519" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#182230">3. Lệch hướng chuyển động (Bắc phải · Nam trái)</text>
+
+  <!-- Bottom note -->
+  <text x="340" y="314" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#506070">Vì Trái Đất hình cầu và tự quay từ Tây sang Đông nên mọi nơi đều lần lượt có ngày và đêm kế tiếp nhau.</text>
+</svg>

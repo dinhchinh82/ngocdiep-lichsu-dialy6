@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Ứng dụng ôn tập Lịch sử & Địa lí lớp 6 (Học kì I · SGK Kết nối tri thức với cuộc sống) dành cho Ngọc Diệp — chạy tĩnh trên trình duyệt, lưu tiến độ cục bộ.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b6e'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='28' font-weight='800' text-anchor='middle' fill='white'%3ESĐ%3C/text%3E%3C/svg%3E">
+  <title>Ngọc Diệp · Lịch sử &amp; Địa lí 6 (HK I · KNTT)</title>
+  <link rel="stylesheet" href="./src/styles/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Bỏ qua tới nội dung chính</a>
+  <header class="site-header">
+    <div class="top">
+      <a class="brand" href="#/home" aria-label="Về trang chủ Ôn tập Lịch sử và Địa lí 6">
+        <span class="logo" aria-hidden="true">SĐ</span>
+        <span>
+          <strong class="brand-name">Lịch sử &amp; Địa lí 6</strong>
+          <small>NGỌC DIỆP · HK I · KNTT · 2026–2027</small>
+        </span>
+      </a>
+      <nav aria-label="Điều hướng chính" id="main-nav">
+        <a href="#/home" data-route="home">Trang chủ</a>
+        <a href="#/units" data-route="units">Chủ đề</a>
+        <a href="#/timeline" data-route="timeline">Dòng thời gian</a>
+        <a href="#/atlas" data-route="atlas">Bảng tra Địa</a>
+        <a href="#/practice" data-route="practice">Luyện tập</a>
+        <a href="#/exam" data-route="exam">Thi thử</a>
+        <a href="#/review" data-route="review">Ôn lỗi</a>
+        <a href="#/progress" data-route="progress">Tiến độ</a>
+        <a href="#/settings" data-route="settings" aria-label="Cài đặt">⚙</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <section class="card loading-state" aria-live="polite">
+      <h1>Đang tải dữ liệu học tập…</h1>
+      <p class="muted">Toàn bộ đề cương Lịch sử &amp; Địa lí 6, dòng thời gian, lược đồ và 6 đề thi thử nằm sẵn trên máy, không cần tài khoản.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Ôn tập theo đề cương Lịch sử &amp; Địa lí 6 (Học kì I · SGK Kết nối tri thức với cuộc sống) dành cho Ngọc Diệp (Chíp).
+    Nội dung bổ trợ &amp; đề thi thử mở rộng là tài liệu ôn luyện tham khảo; tiến độ lưu cục bộ riêng biệt trên trình duyệt này.
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite" class="toast hidden"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

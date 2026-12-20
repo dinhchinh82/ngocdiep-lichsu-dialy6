@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-labelledby="title-mtn desc-mtn">
+  <title id="title-mtn">So sánh Núi trẻ và Núi già dưới tác động của Nội sinh và Ngoại sinh</title>
+  <desc id="desc-mtn">Núi trẻ hình thành hàng chục triệu năm có đỉnh nhọn, sườn dốc, thung lũng sâu. Núi già hình thành hàng trăm triệu năm bị ngoại lực bào mòn nên đỉnh tròn, sườn thoải, thung lũng rộng.</desc>
+  <rect width="680" height="320" rx="14" fill="#faf8f3" stroke="#dfd8ca" stroke-width="2"/>
+  <text x="340" y="28" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#182230">TÁC ĐỘNG ĐỒNG THỜI NỘI SINH &amp; NGOẠI SINH: NÚI TRẺ vs NÚI GIÀ</text>
+
+  <!-- Left: Young Mountain -->
+  <rect x="24" y="48" width="306" height="250" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <text x="177" y="72" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#b45309">NÚI TRẺ (hàng chục triệu năm)</text>
+  <polygon points="48,214 114,104 166,192 222,94 302,214" fill="#d97706" fill-opacity="0.22" stroke="#b45309" stroke-width="3"/>
+  <!-- Upward internal force arrows -->
+  <line x1="114" y1="234" x2="114" y2="196" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="114,188 108,200 120,200" fill="#c0392b"/>
+  <line x1="222" y1="234" x2="222" y2="196" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="222,188 216,200 228,200" fill="#c0392b"/>
+  <text x="177" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#182230">• Đỉnh nhọn · Sườn dốc · Thung lũng sâu</text>
+  <text x="177" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" fill="#506070">• Nội lực nâng lên mạnh, thời gian bào mòn ngắn</text>
+
+  <!-- Right: Old Mountain -->
+  <rect x="350" y="48" width="306" height="250" rx="12" fill="#ffffff" stroke="#0f6b6e" stroke-width="2"/>
+  <text x="503" y="72" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#0f6b6e">NÚI GIÀ (hàng trăm triệu năm)</text>
+  <!-- Dashed original profile -->
+  <path d="M 374 214 L 440 118 L 500 190 L 560 112 L 630 214" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Eroded rounded profile -->
+  <path d="M 374 214 Q 440 140 503 196 Q 566 138 630 214 Z" fill="#0f6b6e" fill-opacity="0.22" stroke="#0f6b6e" stroke-width="3"/>
+  <!-- Downward external erosion arrows -->
+  <line x1="440" y1="100" x2="440" y2="146" stroke="#0284c7" stroke-width="3"/>
+  <polygon points="440,154 434,142 446,142" fill="#0284c7"/>
+  <line x1="566" y1="100" x2="566" y2="146" stroke="#0284c7" stroke-width="3"/>
+  <polygon points="566,154 560,142 572,142" fill="#0284c7"/>
+  <text x="503" y="252" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#182230">• Đỉnh tròn · Sườn thoải · Thung lũng rộng</text>
+  <text x="503" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" fill="#506070">• Chịu tác động bào mòn mạnh, lâu dài của ngoại sinh</text>
+</svg>
